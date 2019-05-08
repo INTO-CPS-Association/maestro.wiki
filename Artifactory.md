@@ -1,0 +1,1 @@
+Snapshot builds are uploaded to: http://overture.au.dk/artifactory/simple/into-cps/org/into-cps/orchestration/coe/

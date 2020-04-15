@@ -1,7 +1,7 @@
-** [Tribal Knowledge](https://www.isixsigma.com/dictionary/tribal-knowledge/) **
+# [Tribal Knowledge](https://www.isixsigma.com/dictionary/tribal-knowledge/)
 - Use JAVA 8
 
-** Guide: **
+# Guide
 
 This is a guide to setting up a development environment for Maestro. 
 It is one way of importing the project, but it is **NOT** the only way.

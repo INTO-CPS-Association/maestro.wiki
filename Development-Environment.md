@@ -1,5 +1,5 @@
 # [Tribal Knowledge](https://www.isixsigma.com/dictionary/tribal-knowledge/)
-- Use JAVA 8
+- Use JAVA 8 when running maven and stuff.
 
 # Guide
 

@@ -58,6 +58,10 @@ With a terminal open on the same folder, run:
 java -jar .\coe-1.0.10-jar-with-dependencies.jar --configuration .\scenario.json  --oneshot --starttime 0.0 --endtime 10.0
 ```
 
+More information about the command line interface can be found in:
+https://into-cps-maestro.readthedocs.io/en/docs/user/index.html
+
+
 
 
 
